@@ -28,7 +28,7 @@ export default function Login() {
 
   return (
     <div className="login">
-      <img src="/escudo.svg" alt="" className="escudo-grande" />
+      <img src="/escudo.png" alt="" className="escudo-grande" />
       <h1>{CLUB.nombre}</h1>
       {paso === 'email' ? (
         <form onSubmit={pedirCodigo}>

@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['escudo.svg', 'favicon.ico', 'apple-touch-icon-180x180.png'],
+      includeAssets: ['escudo.png', 'favicon.ico', 'apple-touch-icon-180x180.png'],
       manifest: {
         name: CLUB.nombre,
         short_name: CLUB.nombreCorto,
@@ -19,7 +19,7 @@ export default defineConfig({
         display: 'standalone',
         orientation: 'portrait',
         theme_color: CLUB.colorPrimario,
-        background_color: CLUB.colorPrimario,
+        background_color: '#ffffff',
         icons: [
           { src: 'pwa-64x64.png', sizes: '64x64', type: 'image/png' },
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },

@@ -38,7 +38,7 @@ export default function App() {
   }, [sesion])
 
   if (!configurado) return <div className="centro"><p>Falta configurar Supabase (ver README).</p></div>
-  if (sesion === undefined) return <div className="centro"><img src="/escudo.svg" className="escudo-grande" alt="" /></div>
+  if (sesion === undefined) return <div className="centro"><img src="/escudo.png" className="escudo-grande" alt="" /></div>
   if (!sesion) return <Login />
 
   const p = perfil?.id === sesion.user.id ? perfil : null
@@ -58,7 +58,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="encabezado">
-        <img src="/escudo.svg" alt="" className="escudo" />
+        <img src="/escudo.png" alt="" className="escudo" />
         <div className="titulo">
           <strong>{CLUB.nombre}</strong>
           <small>{p ? ROLES[p.rol] : '…'}</small>

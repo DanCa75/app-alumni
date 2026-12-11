@@ -1,11 +1,11 @@
 // ===============================================================
-//  Datos del club: cambiá esto y listo (nombre, colores).
-//  El escudo va en public/escudo.svg (o .png, ver README).
+//  Datos del club: nombre y colores.
+//  El escudo va en public/escudo.png (ver README).
 // ===============================================================
 export const CLUB = {
-  nombre: 'Rugby Club',          // nombre completo (pantalla de login, título)
-  nombreCorto: 'RC',              // nombre debajo del ícono en el celular
-  colorPrimario: '#12284c',       // fondo del encabezado, botones
-  colorSecundario: '#f2b705',     // detalles, acentos
+  nombre: 'Asociación Alumni',    // nombre completo (pantalla de login, título)
+  nombreCorto: 'Alumni',          // nombre debajo del ícono en el celular
+  colorPrimario: '#ee2e24',       // rojo del escudo: encabezado, botones
+  colorSecundario: '#211f1f',     // negro del escudo: detalles, acentos
   colorTextoSobrePrimario: '#ffffff',
 }

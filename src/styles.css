@@ -1,5 +1,5 @@
 :root {
-  --primario: #12284c; --secundario: #f2b705; --sobre-primario: #fff;
+  --primario: #ee2e24; --secundario: #211f1f; --sobre-primario: #fff;
   --fondo: #f4f5f7; --texto: #1b1f24; --gris: #6b7280; --borde: #e2e5ea;
   --verde: #15803d; --verde-claro: #dcfce7; --rojo: #b91c1c; --rojo-claro: #fee2e2;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -18,14 +18,14 @@ h2 { margin: .2rem 0 .3rem; }
   background: var(--primario); color: var(--sobre-primario);
   border-bottom: 3px solid var(--secundario);
 }
-.escudo { width: 38px; height: 38px; border-radius: 6px; }
+.escudo { width: 42px; height: 42px; padding: 3px; border-radius: 50%; background: #fff; object-fit: contain; }
 .titulo { flex: 1; display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
 .titulo strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .titulo small { opacity: .8; }
 .estado { font-size: .75rem; padding: .2rem .5rem; border-radius: 99px; white-space: nowrap; }
 .estado.ok { background: rgba(255,255,255,.15); }
-.estado.pend { background: var(--secundario); color: #000; }
-.estado.off { background: var(--rojo); color: #fff; }
+.estado.pend { background: var(--secundario); color: #fff; }
+.estado.off { background: #fff; color: var(--rojo); font-weight: 700; }
 .link-claro { background: none; border: 0; color: inherit; opacity: .85; padding: .3rem; }
 
 .contenido { flex: 1; padding: .8rem; padding-bottom: 5rem; max-width: 720px; width: 100%; margin: 0 auto; }
@@ -37,7 +37,7 @@ h2 { margin: .2rem 0 .3rem; }
 .pestanias button.activa { color: var(--primario); box-shadow: inset 0 3px 0 var(--secundario); }
 
 .centro { text-align: center; padding: 2rem 1rem; color: var(--gris); }
-.escudo-grande { width: 110px; height: 110px; border-radius: 16px; }
+.escudo-grande { width: 130px; height: 130px; padding: 12px; border-radius: 50%; background: #fff; object-fit: contain; }
 .sub { color: var(--gris); font-size: .88rem; margin: .4rem 0 .7rem; }
 .error { color: var(--rojo); }
 .aviso { background: #fef3c7; padding: .5rem .7rem; border-radius: 8px; }
@@ -48,14 +48,14 @@ h2 { margin: .2rem 0 .3rem; }
 .login h1 { margin: .8rem 0 1.5rem; }
 .login form { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: .8rem; text-align: left; }
 .login .link { color: inherit; }
-.login .error { color: #fecaca; }
+.login .error { color: #fff; font-weight: 600; }
 
 label { display: flex; flex-direction: column; gap: .3rem; font-size: .9rem; font-weight: 500; }
 input, select { padding: .7rem .75rem; border: 1px solid var(--borde); border-radius: 10px; background: #fff; color: var(--texto); }
 label.check { flex-direction: row; align-items: center; gap: .4rem; display: inline-flex; }
 .btn { background: var(--primario); color: var(--sobre-primario); border: 0; border-radius: 10px;
   padding: .8rem 1rem; font-weight: 600; cursor: pointer; text-align: center; }
-.login .btn { background: var(--secundario); color: #000; }
+.login .btn { background: var(--secundario); color: #fff; }
 .btn.secundario { background: #fff; color: var(--primario); border: 1.5px solid var(--primario); }
 .btn.chico { padding: .5rem .8rem; font-size: .88rem; margin-bottom: .6rem; width: 100%; }
 .btn:disabled { opacity: .6; }
@@ -67,10 +67,10 @@ label.check { flex-direction: row; align-items: center; gap: .4rem; display: inl
 
 /* Resumen de asistencia */
 .resumen { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: .5rem; margin-bottom: .7rem; }
-.resumen > div { background: var(--primario); color: var(--sobre-primario); border-radius: 12px;
+.resumen > div { background: var(--secundario); color: var(--sobre-primario); border-radius: 12px;
   padding: .6rem .7rem; display: flex; flex-direction: column; justify-content: center; }
 .resumen-principal { flex-direction: row !important; align-items: baseline; flex-wrap: wrap; gap: .3rem; }
-.resumen-principal .grande { font-size: 2.3rem; font-weight: 800; color: var(--secundario); line-height: 1; }
+.resumen-principal .grande { font-size: 2.3rem; font-weight: 800; line-height: 1; }
 .resumen-principal small { width: 100%; opacity: .8; }
 .resumen-linea b { font-size: 1.6rem; line-height: 1; }
 .resumen-linea small { opacity: .8; }

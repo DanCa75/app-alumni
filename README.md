@@ -1,4 +1,4 @@
-# App del club: plantel y asistencia
+# Asociación Alumni: plantel y asistencia
 
 Web app instalable (PWA) con React, Supabase y Cloudflare Pages.
 
@@ -15,8 +15,7 @@ Web app instalable (PWA) con React, Supabase y Cloudflare Pages.
 
 ## Personalizar el club
 - `src/club.config.js`: nombre y colores.
-- `public/escudo.svg`: el escudo. Reemplazalo y corré `npm run icons` para regenerar los íconos de la app.
-  Si tu escudo es PNG, guardalo como `public/escudo.png` (cuadrado, mínimo 512×512) y cambiá `escudo.svg` por `escudo.png` en `pwa-assets.config.js`, `index.html` y `src/App.jsx`.
+- `public/escudo.png`: el escudo (cuadrado, fondo transparente, ideal 1024×1024). Si lo reemplazás, corré `npm run icons` para regenerar los íconos de la app.
 
 ## Formato del Excel / CSV
 La primera fila tiene que traer los encabezados: **Nombre, Apellido, Puesto, Línea, División** (y **Email**, opcional).
