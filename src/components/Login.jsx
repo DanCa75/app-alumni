@@ -13,7 +13,10 @@ export default function Login() {
 
   const pedirCodigo = async (e) => {
     e.preventDefault(); setCargando(true); setMsg('')
-    const { error } = await supabase.auth.signInWithOtp({ email: email.trim().toLowerCase() })
+    const { error } = await supabase.auth.signInWithOtp({
+      email: email.trim().toLowerCase(),
+      options: { emailRedirectTo: window.location.origin },  // si el email trae link en vez de código, también sirve
+    })
     setCargando(false)
     if (error) return setMsg(error.message.includes('rate') ? 'Demasiados intentos. Esperá unos minutos.' : error.message)
     setPaso('codigo')
@@ -40,7 +43,7 @@ export default function Login() {
         </form>
       ) : (
         <form onSubmit={verificar}>
-          <p>Te mandamos un código a <b>{email}</b>.</p>
+          <p>Te mandamos un email a <b>{email}</b>. Escribí el código que trae, o tocá el link del email.</p>
           <label>Código
             <input inputMode="numeric" autoComplete="one-time-code" maxLength={10} required autoFocus
               value={codigo} onChange={(e) => setCodigo(e.target.value.replace(/\D/g, ''))} />
